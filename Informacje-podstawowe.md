@@ -1,0 +1,1 @@
+Tutaj będą informacje podstawowe takie jak dane do logowania itd.
