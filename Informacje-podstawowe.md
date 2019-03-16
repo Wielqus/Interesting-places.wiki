@@ -4,6 +4,6 @@ Uruchamiamy android studio, wybieramy **File>New>Project from version control>gi
 
 Do pola URL wklejamy link:
 
-`https://github.com/Wielqus/Interesting-places`
+`https://github.com/Wielqus/Interesting-places.git`
 
 i klikamy clone
