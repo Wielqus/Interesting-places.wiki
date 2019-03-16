@@ -1,1 +1,9 @@
-Tutaj będą informacje podstawowe takie jak dane do logowania itd.
+Ściągnięcie i uruchomienie aplikacji:
+
+Uruchamiamy android studio, wybieramy **File>New>Project from version control>git**.
+
+Do pola URL wklejamy link:
+
+`https://github.com/Wielqus/Interesting-places`
+
+i klikamy clone
