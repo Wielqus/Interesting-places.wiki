@@ -2,7 +2,7 @@
 
 https://material.io/develop/android/
 
-Należy zwrócić uwagę że my korzystamy z > > android.support.design a nie z > com.google.android.material a więc przykładowo zamiast
+Należy zwrócić uwagę że my korzystamy z > >android.support.design a nie z > com.google.android.material a więc przykładowo zamiast
 
 `<com.google.android.material.button.MaterialButton
     android:id="@+id/material_button"
