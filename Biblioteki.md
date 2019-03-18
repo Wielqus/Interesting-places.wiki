@@ -2,7 +2,7 @@
 
 https://material.io/develop/android/
 
-Należy zwrócić uwagę że my korzystamy z > >android.support.design> a nie z > com.google.android.material a więc przykładowo zamiast
+Należy zwrócić uwagę że my korzystamy z _**android.support.design**_ a nie z _**com.google.android.material**_ a więc przykładowo zamiast
 
 `<com.google.android.material.button.MaterialButton
     android:id="@+id/material_button"
@@ -19,3 +19,11 @@ należy użyć
             android:layout_marginTop="0dp"
             android:layout_marginEnd="0dp"
             android:layout_marginBottom="0dp" />`
+
+## FireBase
+
+https://firebase.google.com/
+
+## GoogleMaps
+
+https://developers.google.com/maps/documentation/android-sdk/intro
